@@ -1,0 +1,25 @@
+# Virtual environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables & Secrets
+.env
+
+# Data files, runs, and weights (Too large or private for git)
+data/
+runs/
+*.pt
+
+# IDE
+.vscode/
+.idea/
+
+# Ignore all markdown docs (private user logs) except README
+*.md
+!README.md
+
+# OS
+Thumbs.db
+.DS_Store

@@ -1,0 +1,19 @@
+# Temel görüntü işleme
+opencv-python==4.13.0.92
+numpy>=1.26.4
+
+# YOLO — YOLO26 dahil en güncel
+ultralytics==8.4.45
+
+# Re-ID
+torchreid
+
+# Geometri / ROI
+shapely==2.0.4
+
+# Veritabanı — Supabase (şimdilik devre dışı, lokal JSON modu)
+# supabase
+
+# Ortam & loglama
+python-dotenv==1.0.1
+loguru==0.7.2
